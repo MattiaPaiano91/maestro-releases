@@ -1,11 +1,11 @@
 {
-  "version": "2.1.7",
-  "notes": "## 2026-11-23 — Versione 2.1.7: streaming Pi\n\n- Corretto lo streaming delle risposte Pi dopo messaggi intermedi vuoti.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.7)\n\nSource-Commit: 697d8bed6a36f9ba89afca3ecfceb465c1334218",
-  "pub_date": "2026-11-23T08:18:45.073Z",
+  "version": "2.1.9",
+  "notes": "## 2026-12-09 — Versione 2.1.9: cambio agente e pipeline\n\n- Il cambio agente non trasferisce il modello del provider precedente alla nuova sessione.\n- I modelli vengono ricaricati per la sessione selezionata; le risposte obsolete non sostituiscono il catalogo attivo.\n- Lo storico delle altre sessioni dell'Aula viene caricato in parallelo, senza bloccare la chat attiva. Le risposte tardive di un'altra Aula vengono scartate.\n- Corretta la formattazione Rust che bloccava la pipeline della versione 2.1.8.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.9)\n\nSource-Commit: 87f1ac6ca190796c4066d33ee2f2de318dd4d0a2",
+  "pub_date": "2026-12-09T11:38:06.838Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.7/Maestro_2.1.7_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z0ZIZ0FCNE41a09TaWpiYXQvS295TEgvRE9yMTBxNWkyUVByWGZhMi9vV2JadGZtMkZiOGFpYVdtTnc4dnNWb0ZYRGtnbER3ZkVvaFUxRkZrQ2RHOFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDIxOTA0CWZpbGU6TWFlc3Ryb18yLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjcKdytKVXhSUW9VMThyV2c4QkxLTWVQMFQ5d0pZa1FlK0c5TU1WVnNHVHNieDVYejhZNk1ZQ0k5T3orMUJGbHliZHNQMTNOYW00dE5jYWMzVFVlMmd2Q2c9PQo="
+      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.9/Maestro_2.1.9_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z01pMUZrM280Qm83d2luZXVsVFYwc3NDSEN4eS81RkxvQ04wQ0JzMmtSQUJENy84cDJxUnNSRUppcXoxK2lMZGZmQVZUV3JnN05rZFAzUkdPWW9FcmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MjM0CWZpbGU6TWFlc3Ryb18yLjEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjkKUTBmNDhveW1tck94SXp4V2NCWG5DVE1POHZ3MHZGa2Fmejl5OWk1bkI5RmRWSUh0UEtTSEUwTlc5WTVyemNZWFR5RzcwYTRYbUpacENyZ3RyRjAwQmc9PQo="
     }
   }
 }

@@ -1,7 +1,10 @@
-## 2026-11-23 — Versione 2.1.7: streaming Pi
+## 2026-12-09 — Versione 2.1.9: cambio agente e pipeline
 
-- Corretto lo streaming delle risposte Pi dopo messaggi intermedi vuoti.
+- Il cambio agente non trasferisce il modello del provider precedente alla nuova sessione.
+- I modelli vengono ricaricati per la sessione selezionata; le risposte obsolete non sostituiscono il catalogo attivo.
+- Lo storico delle altre sessioni dell'Aula viene caricato in parallelo, senza bloccare la chat attiva. Le risposte tardive di un'altra Aula vengono scartate.
+- Corretta la formattazione Rust che bloccava la pipeline della versione 2.1.8.
 
-[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.7)
+[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.9)
 
-Source-Commit: 697d8bed6a36f9ba89afca3ecfceb465c1334218
+Source-Commit: 87f1ac6ca190796c4066d33ee2f2de318dd4d0a2
