@@ -1,11 +1,11 @@
 {
-  "version": "2.1.9",
-  "notes": "## 2026-12-09 — Versione 2.1.9: cambio agente e pipeline\n\n- Il cambio agente non trasferisce il modello del provider precedente alla nuova sessione.\n- I modelli vengono ricaricati per la sessione selezionata; le risposte obsolete non sostituiscono il catalogo attivo.\n- Lo storico delle altre sessioni dell'Aula viene caricato in parallelo, senza bloccare la chat attiva. Le risposte tardive di un'altra Aula vengono scartate.\n- Corretta la formattazione Rust che bloccava la pipeline della versione 2.1.8.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.9)\n\nSource-Commit: 87f1ac6ca190796c4066d33ee2f2de318dd4d0a2",
-  "pub_date": "2026-12-09T11:38:06.838Z",
+  "version": "2.1.10",
+  "notes": "## 2026-12-14 — Versione 2.1.10: server remoto e client mobile\n\n- Server headless con `codex-orchestrator --server` e TLS tramite `MAESTRO_SERVER_TLS_CERT` e `MAESTRO_SERVER_TLS_KEY`.\n- Pairing dei dispositivi con codice monouso a scadenza e registro dispositivi revocabile.\n- Client mobile installabile come app web dal menu del browser; APK Android nativo non ancora disponibile.\n- Vista mobile della chat ampliata: informazioni di progetto e Aula richiudibili, strumenti compatti e composer meno ingombrante.\n- Piano di migrazione locale→remoto documentato; database del server separato dai dati locali.\n- Verifica ARM64 nella pipeline di rilascio.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.10)\n\nSource-Commit: a650ee7a96a29d1103d5e9936149df23228913ae",
+  "pub_date": "2026-12-23T18:14:40.635Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.9/Maestro_2.1.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z01pMUZrM280Qm83d2luZXVsVFYwc3NDSEN4eS81RkxvQ04wQ0JzMmtSQUJENy84cDJxUnNSRUppcXoxK2lMZGZmQVZUV3JnN05rZFAzUkdPWW9FcmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MjM0CWZpbGU6TWFlc3Ryb18yLjEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjkKUTBmNDhveW1tck94SXp4V2NCWG5DVE1POHZ3MHZGa2Fmejl5OWk1bkI5RmRWSUh0UEtTSEUwTlc5WTVyemNZWFR5RzcwYTRYbUpacENyZ3RyRjAwQmc9PQo="
+      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.10/Maestro_2.1.10_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z0xER2trMm1GVEpFNUtFVGNWdVNLZHlRWGVSMkF0blo3dEZvL2xqc1JOVGpYSHVRNUN0cUQyRmRuNFFWOXRoZ2JsWnNydWhMeTBuWnF2VXBMZjJTOUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5NjU5CWZpbGU6TWFlc3Ryb18yLjEuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xMApNWk1PV0VhZU5QYSsrVTdoTDFRNjN0T2orNjJIbGl4YjB2QXB6T0Q3MGhUR3hjaE1la05rajUrSjF1UnV6ODErTmlxZXFPZWJBK05uR0M1dTFEQWRCdz09Cg=="
     }
   }
 }

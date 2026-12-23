@@ -1,10 +1,12 @@
-## 2026-12-09 — Versione 2.1.9: cambio agente e pipeline
+## 2026-12-14 — Versione 2.1.10: server remoto e client mobile
 
-- Il cambio agente non trasferisce il modello del provider precedente alla nuova sessione.
-- I modelli vengono ricaricati per la sessione selezionata; le risposte obsolete non sostituiscono il catalogo attivo.
-- Lo storico delle altre sessioni dell'Aula viene caricato in parallelo, senza bloccare la chat attiva. Le risposte tardive di un'altra Aula vengono scartate.
-- Corretta la formattazione Rust che bloccava la pipeline della versione 2.1.8.
+- Server headless con `codex-orchestrator --server` e TLS tramite `MAESTRO_SERVER_TLS_CERT` e `MAESTRO_SERVER_TLS_KEY`.
+- Pairing dei dispositivi con codice monouso a scadenza e registro dispositivi revocabile.
+- Client mobile installabile come app web dal menu del browser; APK Android nativo non ancora disponibile.
+- Vista mobile della chat ampliata: informazioni di progetto e Aula richiudibili, strumenti compatti e composer meno ingombrante.
+- Piano di migrazione locale→remoto documentato; database del server separato dai dati locali.
+- Verifica ARM64 nella pipeline di rilascio.
 
-[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.9)
+[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.10)
 
-Source-Commit: 87f1ac6ca190796c4066d33ee2f2de318dd4d0a2
+Source-Commit: a650ee7a96a29d1103d5e9936149df23228913ae
