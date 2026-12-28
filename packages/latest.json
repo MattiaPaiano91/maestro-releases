@@ -1,11 +1,11 @@
 {
-  "version": "2.1.10",
-  "notes": "## 2026-12-14 — Versione 2.1.10: server remoto e client mobile\n\n- Server headless con `codex-orchestrator --server` e TLS tramite `MAESTRO_SERVER_TLS_CERT` e `MAESTRO_SERVER_TLS_KEY`.\n- Pairing dei dispositivi con codice monouso a scadenza e registro dispositivi revocabile.\n- Client mobile installabile come app web dal menu del browser; APK Android nativo non ancora disponibile.\n- Vista mobile della chat ampliata: informazioni di progetto e Aula richiudibili, strumenti compatti e composer meno ingombrante.\n- Piano di migrazione locale→remoto documentato; database del server separato dai dati locali.\n- Verifica ARM64 nella pipeline di rilascio.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.10)\n\nSource-Commit: a650ee7a96a29d1103d5e9936149df23228913ae",
-  "pub_date": "2026-12-23T18:14:40.635Z",
+  "version": "2.1.11",
+  "notes": "## 2026-12-28 — Versione 2.1.11: agente Open Code\n\n- Nuovo provider **Open Code** rilevato come `opencode` nel `PATH` o tramite `OPENCODE_BIN`.\n- Integrazione tramite Agent Client Protocol con `opencode acp`, lo stesso layer di traduzione usato dagli altri agenti ACP.\n- Discovery, probe e inventario agenti estesi a Open Code; il provider viene creato solo quando la CLI è installata.\n\n[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.11)\n\nSource-Commit: c79c59b793d51fd5e8de85f08e190c42f11eba91",
+  "pub_date": "2026-12-28T14:41:45.913Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.10/Maestro_2.1.10_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z0xER2trMm1GVEpFNUtFVGNWdVNLZHlRWGVSMkF0blo3dEZvL2xqc1JOVGpYSHVRNUN0cUQyRmRuNFFWOXRoZ2JsWnNydWhMeTBuWnF2VXBMZjJTOUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ5NjU5CWZpbGU6TWFlc3Ryb18yLjEuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xMApNWk1PV0VhZU5QYSsrVTdoTDFRNjN0T2orNjJIbGl4YjB2QXB6T0Q3MGhUR3hjaE1la05rajUrSjF1UnV6ODErTmlxZXFPZWJBK05uR0M1dTFEQWRCdz09Cg=="
+      "url": "https://github.com/MattiaPaiano91/maestro-releases/releases/download/v2.1.11/Maestro_2.1.11_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZjVxQTZmMWQ3Z0t5bmNOaFpKYUJqQkxObGo4Vmh1U3V3SjdyRGJ4bFNHT29va2twaWszNFZ5Z0pPT1U5OXdlTURob2QyOW1JV1JCbjJ6WkVkU1g0eUZTRURlTkNER1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY4ODIzCWZpbGU6TWFlc3Ryb18yLjEuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xMQpsNHg0dlhvVDlZUStVc3RSbGtITlRZaVQ5OWlBTHNEY0JxdnpJRE1XZ2NBSnBycXZxVHRRTU5wWnIwOW1IbVpCZzJwaVN3c1krcjBkQjIwdDF0WlZEdz09Cg=="
     }
   }
 }
