@@ -1,9 +1,11 @@
-## 2026-12-28 — Versione 2.1.11: agente Open Code
+## 2026-12-29 — Versione 2.1.12: Workbench e terminale remoto
 
-- Nuovo provider **Open Code** rilevato come `opencode` nel `PATH` o tramite `OPENCODE_BIN`.
-- Integrazione tramite Agent Client Protocol con `opencode acp`, lo stesso layer di traduzione usato dagli altri agenti ACP.
-- Discovery, probe e inventario agenti estesi a Open Code; il provider viene creato solo quando la CLI è installata.
+- Chat, Explorer, editor Monaco e strumenti del progetto si aprono in schede Dockview. Maestro salva la disposizione per progetto e riapre la chat quando manca un layout.
+- Corretto il cambio di scheda e ripristinato l’accesso a dettagli e note dall’intestazione.
+- Le pagine del Workbench usano la connessione autenticata al server remoto.
+- Terminale remoto opzionale per Linux con Bash isolata nel progetto, senza rete. Richiede Bubblewrap e l’attivazione sul server.
+- Gli adapter Pi e ACP ricevono le immagini allegate quando il modello supporta input visivi.
 
-[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.11)
+[Scarica Maestro per Windows](https://github.com/MattiaPaiano91/maestro-releases/releases/tag/v2.1.12)
 
-Source-Commit: c79c59b793d51fd5e8de85f08e190c42f11eba91
+Source-Commit: d14ae93d2443445675a4985cf349bbff03acd2a0
